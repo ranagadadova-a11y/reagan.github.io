@@ -1,0 +1,352 @@
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+
+	display: block}
+
+
+html {
+	height: 100%;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
+
+.block{
+
+	display: block;
+	padding: 30px 0px 0px 300px;
+	width: 1400px;
+	height: 100px;
+	background-color: rgba(64,150,238,1);
+	background: linear-gradient;
+	box-shadow: 0 0 10px #000;
+	border: solid 5px rgba(64,150,238,1);
+}
+
+
+.list{
+	text-decoration: none;
+	padding: 0px 20px 0px 0px;
+	font-size: 15px;
+	color: white;
+}
+
+.list:hover{
+
+	color: yellow;
+	text-decoration: underline;
+}
+
+.list:active{
+	color: grey;
+}
+
+
+
+.list2{
+	text-decoration: none;
+	padding: 0px 20px 0px 0px;
+	font-size: 15px;
+	color: white;
+}
+.list2:hover{
+	color: yellow;
+	text-decoration: underline;
+}
+.list2:active{
+	color: grey;
+}
+
+.list3{
+	text-decoration: none;
+	padding: 0px 20px 0px 0px;
+	font-size: 15px;
+	color: white;	
+}
+
+.list3:hover{
+	color:yellow;
+	text-decoration:underline;
+}
+
+.list3:active{
+	color: grey;
+}
+.list4{
+	text-decoration: none;
+	padding: 0px 20px 0px 0px;
+	font-size: 15px;
+	color: white;
+	
+}
+.list4:hover{
+	color: yellow;
+	text-decoration: underline;
+}
+
+.list4:active{
+	color: grey;
+}
+
+.list5{
+
+	text-decoration: none;
+	padding:0px 20px 0px 150px;
+	font-size: 12px;
+	color: white;	
+}
+
+.list5:hover{
+	color:yellow;
+	text-decoration: underline;
+}
+
+.list5:active{
+	color: grey;
+}
+
+
+
+.list6{
+
+	width: 64px;
+	height: 64px;
+	padding:  0px 0px 0px 0px;
+	background: url('..//img/dom_ubt5x0dwjmmy_64.png')no-repeat;
+	margin-top: 10px;
+	right: 40px;
+	position: relative;
+   
+ }
+
+
+.list7{
+
+	margin-top: -50px;
+	text-decoration: none;
+	padding: 0px 0px 0px 40px;
+	font-size: 15px;
+	color: white;
+	font-weight: 500;
+}
+
+
+.list8{
+
+	margin-top: 5px;
+	text-decoration: none;
+	padding: 0px 0px 0px 40px;
+	font-size: 10px;
+	color: white;
+	font-weight: 400;
+
+}
+
+.list9{
+
+	margin-top: -30px;
+	text-decoration: none;
+	padding: 0px 0px 0px 190px;
+	font-size: 12px;
+	color: white;
+	font-weight: 500;
+}
+
+
+.list10{
+
+	margin-top: 11px;
+	text-decoration: none;
+	padding: 0px 0px 0px 190px;
+	font-size: 8px;
+	color: white;
+	font-weight: 400;
+
+}
+
+
+
+.textbutton{
+
+	padding: 0px 0px 0px 0px;
+	display: block;
+	width: 70px;
+	height: 30px;
+	background-color: grey;
+	border: none;
+	border-radius: 10px;
+	font-size: 10px;
+	color: black;
+	text-transform: uppercase;
+	margin: 0px 0px 0px 685px;
+	 position: absolute;
+	 top: 80px;
+
+}
+
+
+
+.textbutton:visited{
+
+	color:white;
+}
+
+.textbutton:hover{
+
+	text-decoration: none;
+	color:black;
+}
+
+
+
+.list11{
+
+
+	display: block;
+	margin-top: -26px;
+	text-decoration: none;
+	padding: 0px 0px 0px 600px;
+	font-size:11px;
+	color: white;
+	font-weight: 400;
+}
+
+.list12{
+
+	display: block;
+	margin-top: 5px;
+	text-decoration: none;
+	padding: 0px 0px 0px 600px;
+	font-size: 9px;
+	color: white;
+	font-weight: 400;
+}
+
+
+
+
+.list13{
+
+	width: 64px;
+	height: 64px;
+	padding:  0px 0px 0px 0px;
+	background: url('../img/icons8-наушники-24.png')no-repeat;
+	margin-top: -27px;
+	left: 570px;
+	position: relative;
+   
+}
+
+
+.list14{
+
+
+	width: 64px;
+	height: 64px;
+	padding:  0px 0px 0px 0px;
+	background: url('..//img/dom_ubt5x0dwjmmy_64')no-repeat;
+	margin-top: -60px;
+	left: 778px;
+	position: relative;
+}
+
+
+
+
+.list16{
+
+	margin-top: -55px;
+	tex5t-decoration: none;
+	padding: 0px 0px 0px 800px;
+	font-size: 11px;
+	color: white;
+	
+}
+
+.list15{
+	
+	margin-top: -33px;
+	tex5t-decoration: none;
+	padding: 10px 0px 30px 800px;
+	font-size: 11px;
+	color: white;
+
+}
+
+
+.text{
+	margin:0px 10px 0px 200px;
+	display: block;
+	height: 534px;
+	width: 800px;
+	padding:0px 0px 0px 0px;
+	background-image: url('..//img/men.jpeg');
+	
+}
+
+.text1{
+	display: block;
+	padding: 0px 0px 0px 0px;
+	text-decoration: none;
+	padding:0px 0px 0px 250px;
+	font-size: 15px;
+	color: black;
+	margin-top: -520px;
+}
+
+
+.text2{
+	display: block;
+	padding: 0px 0px 0px 0px;
+	text-decoration: none;
+	padding: 20px 0px 0px 210px;
+	font-size: 20px;
+	color: black;
+}
+
+.text3{
+	display: block;
+	padding: 0px 0px 0px 0px;
+	text-decoration: none;
+	padding: 10px 0px 0px 0px;
+	font-size: 20px;
+	color: black;
+}
